@@ -24,11 +24,7 @@ If the corpus includes materials from earlier releases (e.g., September 8, 2025 
   - `IMAGES/` – Image-based files (primarily JPG) converted to text via OCR.
 - **Filenames / paths**:
   - Filenames preserve the relative path and naming conventions from the original Google Drive release, to facilitate cross-referencing back to the official source files.
-- **Suggested fields** (if using a tabular format):
-  - `doc_id`: Internal identifier.
-  - `source_path`: Original relative path / filename from the committee’s Google Drive.
-  - `text`: Extracted plain-text content.
-  - Optional: `ocr_engine`, `ocr_confidence`, or similar metadata for OCR-derived records.
+
 
 ## Processing
 
