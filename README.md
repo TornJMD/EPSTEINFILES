@@ -1,25 +1,31 @@
 # U.S. House Oversight Epstein Estate Documents
 
-## Usage
+The motivation for curating this dataset is to enable transparent exploration of the Epstein estate documents. 
+By making this corpus accessible the goal is to empower AI practitioners, researchers, and enthusiasts to build RAG based systems 
+that surface patterns, connections, and insights that are difficult to obtain through manual inspection.
 
-This dataset is provided for **research and exploratory analysis** in controlled settings, with focus on:
+## Usage and Responsibilities (Required Reading)
 
-- Evaluating information retrieval and Retrieval Augmented Generation systems.
+This dataset is provided for **research and exploratory analysis** in controlled settings, with a focus on:
+
+- Evaluating information retrieval and retrieval augmented generation (RAG) systems.
 - Developing and testing search, clustering, and summarization methods on a real world corpus.
-- Examining the structure and content of the public records related to the Epstein estate documents.
+
+**Users are responsible for:**
+
+- Using the dataset only for lawful purposes and in accordance with institutional and ethical review requirements.
+- Treating individuals mentioned in the documents with respect, and avoiding sensationalism or misuse of sensitive material.
+- Clearly distinguishing model generated content and exploratory findings from verified facts, and citing primary sources where appropriate.
 
 It is **not** intended for:
 
-- Finetuning a Language model
+- Fine-tuning language models.
 - Harassment, doxing, or targeted attacks on any individual or group.
 - Attempts to deanonymize redacted information or circumvent existing redactions.
 - Making or amplifying unverified allegations as factual claims.
-
+- 
 All use must comply with applicable law, institutional policies, and the terms of the original House releases. See the “Legal and copyright status” and “Ethical and content warning” sections below before working with this corpus.
 
-## Overview
-
-This dataset is a text only corpus derived from documents released by the U.S. House Committee on Oversight and Government Reform related to the estate of Jeffrey Epstein. The corpus consists of more than 25,000 machine-readable text files produced from the official committee releases and associated image-based records.
 
 ## Source
 
@@ -33,7 +39,7 @@ The underlying materials are distributed via a Google Drive structure maintained
 ## Dataset contents
 
 - **Documents**: Over 25,000 plain text files derived from the committee’s public releases organized in a single csv file
-- **Source groups**:
+- **Source Folders**:
   - `TEXT/` – Files that were originally text-based (e.g., PDFs, emails) and converted to plain text.
   - `IMAGES/` – Image files (primarily JPG) converted to text via OCR.
 
