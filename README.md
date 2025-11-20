@@ -1,12 +1,12 @@
 # U.S. House Oversight Epstein Estate Documents
 
 The motivation for curating this dataset is to enable transparent exploration of the Epstein estate documents. 
-By making this corpus accessible the goal is to empower AI practitioners, researchers, and enthusiasts to build RAG based systems 
-that surface patterns, connections, and insights that are difficult to obtain through manual inspection.
+The goal is to empower AI practitioners, researchers, and enthusiasts to build RAG based systems 
+that can identify patterns, connections, and insights that are difficult to obtain through manual inspection.
 
 ## Usage and Responsibilities (Required Reading)
 
-This dataset is provided for **research and exploratory analysis** in controlled settings, with a focus on:
+This dataset is provided for **research and exploratory analysis** with a focus on:
 
 - Evaluating information retrieval and retrieval augmented generation (RAG) systems.
 - Developing and testing search, clustering, and summarization methods on a real world corpus.
@@ -23,11 +23,11 @@ It is **not** intended for:
 - Harassment, doxing, or targeted attacks on any individual or group.
 - Attempts to deanonymize redacted information or circumvent existing redactions.
 - Making or amplifying unverified allegations as factual claims.
-- 
+  
 All use must comply with applicable law, institutional policies, and the terms of the original House releases. See the “Legal and copyright status” and “Ethical and content warning” sections below before working with this corpus.
 
 
-## Source
+## Source (All data derived from publicly released materials)
 
 All documents originate from the public release **“Oversight Committee Releases Additional Epstein Estate Documents”** on the official House Oversight Committee website (press release dated **November 12, 2025**):
 
