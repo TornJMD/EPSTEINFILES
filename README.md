@@ -19,7 +19,7 @@ All use must comply with applicable law, institutional policies, and the terms o
 
 ## Overview
 
-This dataset is a text-only corpus derived from documents released by the U.S. House Committee on Oversight and Government Reform related to the estate of Jeffrey Epstein. The corpus consists of more than 25,000 machine-readable text files produced from the official committee releases and associated image-based records.
+This dataset is a text only corpus derived from documents released by the U.S. House Committee on Oversight and Government Reform related to the estate of Jeffrey Epstein. The corpus consists of more than 25,000 machine-readable text files produced from the official committee releases and associated image-based records.
 
 ## Source
 
@@ -29,16 +29,15 @@ https://oversight.house.gov/release/oversight-committee-releases-additional-epst
 
 The underlying materials are distributed via a Google Drive structure maintained by the Committee. This dataset is an independent derivative collection built from that release and is **not** an official product of the U.S. House of Representatives or the Committee on Oversight and Government Reform.
 
-If the corpus includes materials from earlier releases (e.g., September 8, 2025 records) you should also consult those associated press releases on the same site.
 
 ## Dataset contents
 
-- **Documents**: >25,000 plain-text documents derived from the committee’s public releases.
+- **Documents**: Over 25,000 plain text files derived from the committee’s public releases organized in a single csv file
 - **Source groups**:
   - `TEXT/` – Files that were originally text-based (e.g., PDFs, emails) and converted to plain text.
-  - `IMAGES/` – Image-based files (primarily JPG) converted to text via OCR.
-- **Filenames / paths**:
-  - Filenames preserve the relative path and naming conventions from the original Google Drive release, to facilitate cross-referencing back to the official source files.
+  - `IMAGES/` – Image files (primarily JPG) converted to text via OCR.
+
+**Filenames preserve the relative path and naming conventions from the original Google Drive release, to facilitate cross-referencing back to the official source files.**
 
 
 ## Processing
