@@ -1,5 +1,14 @@
 # U.S. House Oversight Epstein Estate Documents
 
+## Usage
+
+This dataset is provided for **research and exploratory analysis** in controlled settings, with a primary focus on:
+
+- Evaluating information retrieval and Retrieval-Augmented Generation (RAG) systems.
+- Developing and testing search, clustering, and summarization methods on a real-world corpus.
+- Examining the structure and content of the public record related to the Epstein estate documents.
+
+
 ## Overview
 
 This dataset is a text-only corpus derived from documents released by the U.S. House Committee on Oversight and Government Reform related to the estate of Jeffrey Epstein. It is intended as a resource for text analysis, search, and research into the public record surrounding the Epstein investigations.
