@@ -2,16 +2,16 @@
 
 ## Usage
 
-This dataset is provided for **research and exploratory analysis** in controlled settings, with a primary focus on:
+This dataset is provided for **research and exploratory analysis** in controlled settings, with focus on:
 
-- Evaluating information retrieval and Retrieval-Augmented Generation (RAG) systems.
-- Developing and testing search, clustering, and summarization methods on a real-world corpus.
-- Examining the structure and content of the public record related to the Epstein estate documents.
+- Evaluating information retrieval and Retrieval Augmented Generation systems.
+- Developing and testing search, clustering, and summarization methods on a real world corpus.
+- Examining the structure and content of the public records related to the Epstein estate documents.
 
 It is **not** intended for:
 
 - Finetuning a Language model
-- Harassment, doxxing, or targeted attacks on any individual or group.
+- Harassment, doxing, or targeted attacks on any individual or group.
 - Attempts to deanonymize redacted information or circumvent existing redactions.
 - Making or amplifying unverified allegations as factual claims.
 
@@ -19,9 +19,7 @@ All use must comply with applicable law, institutional policies, and the terms o
 
 ## Overview
 
-This dataset is a text-only corpus derived from documents released by the U.S. House Committee on Oversight and Government Reform related to the estate of Jeffrey Epstein. It is intended as a resource for text analysis, search, and research into the public record surrounding the Epstein investigations.
-
-The corpus consists of more than 25,000 machine-readable text files produced from the official committee releases and associated image-based records.
+This dataset is a text-only corpus derived from documents released by the U.S. House Committee on Oversight and Government Reform related to the estate of Jeffrey Epstein. The corpus consists of more than 25,000 machine-readable text files produced from the official committee releases and associated image-based records.
 
 ## Source
 
