@@ -8,6 +8,14 @@ This dataset is provided for **research and exploratory analysis** in controlled
 - Developing and testing search, clustering, and summarization methods on a real-world corpus.
 - Examining the structure and content of the public record related to the Epstein estate documents.
 
+It is **not** intended for:
+
+- Finetuning a Language model
+- Harassment, doxxing, or targeted attacks on any individual or group.
+- Attempts to deanonymize redacted information or circumvent existing redactions.
+- Making or amplifying unverified allegations as factual claims.
+
+All use must comply with applicable law, institutional policies, and the terms of the original House releases. See the “Legal and copyright status” and “Ethical and content warning” sections below before working with this corpus.
 
 ## Overview
 
