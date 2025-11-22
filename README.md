@@ -6,8 +6,8 @@ tags:
 ---
 # U.S. House Oversight Epstein Estate Documents
 
-The goal is to empower AI practitioners, researchers, and enthusiasts to perform exploratory analysis and build RAG-based systems that 
-can identify patterns, connections, and insights that were otherwise practically impossible to uncover through manual inspection. **The dataset
+The goal is to empower AI enthusiasts and researchers to perform exploratory analysis and build RAG systems that 
+can extract deep insights that were otherwise practically impossible to uncover through manual inspection. **The dataset
 was first posted on r/LocalLLaMA on Nov 16 and later updated and published on Hugging Face based on feedback from the community**
 
 ## Usage and Responsibilities (Required Reading)
