@@ -1,8 +1,14 @@
+---
+language:
+- en
+tags:
+- legal
+---
 # U.S. House Oversight Epstein Estate Documents
 
-The motivation for curating this dataset is to enable transparent exploration of the Epstein estate documents. 
-The goal is to empower AI practitioners, researchers, and enthusiasts to build RAG based systems 
-that can identify patterns, connections, and insights that are difficult to obtain through manual inspection.
+The goal is to empower AI practitioners, researchers, and enthusiasts to perform exploratory analysis and build RAG-based systems that 
+can identify patterns, connections, and insights that were otherwise practically impossible to uncover through manual inspection. **The dataset
+and usage guidelines was first posted on r/LocalLLaMA and were further updated based on feedback from the community**
 
 ## Usage and Responsibilities (Required Reading)
 
@@ -89,4 +95,3 @@ Recommended / common use cases include:
 - Text mining and exploratory analysis of the *public record* surrounding the Epstein estate documents.
 - Search / retrieval experiments (e.g., indexing, ranking, IR/RAG prototypes) conducted in controlled or research settings.
 - Qualitative review by journalists, historians, or legal scholars.
-
