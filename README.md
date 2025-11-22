@@ -8,7 +8,7 @@ tags:
 
 The goal is to empower AI practitioners, researchers, and enthusiasts to perform exploratory analysis and build RAG-based systems that 
 can identify patterns, connections, and insights that were otherwise practically impossible to uncover through manual inspection. **The dataset
-and usage guidelines was first posted on r/LocalLLaMA and were further updated based on feedback from the community**
+was first posted on r/LocalLLaMA on Nov 16 and later updated and published on Hugging Face based on feedback from the community**
 
 ## Usage and Responsibilities (Required Reading)
 
